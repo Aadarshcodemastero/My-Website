@@ -1,2 +1,2 @@
 # My-Website
-Everyone one can use this website source code 
+Everyone can use this website source code 
